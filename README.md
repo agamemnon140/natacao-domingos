@@ -22,7 +22,7 @@ O reteste de 8 nov mostrou que as 10 semanas do ciclo 1 melhoraram velocidade e 
 | 13 | Teste de costas (200 máx, sem pé de pato) + 4×100 @ 2'48" c/ 15" | 1.300 | ✅ 15 nov — costas ~7'00" (3'30"/100, pior que agosto); 4×100 a 2'25"–2'40" com 45–60" de pausa (tiro, não limiar) |
 | 14 | 4×200 @ 5'36" (CSS+3") c/ 20" | 1.500 | ✅ 21 nov — 5'15" · 5'40" · 5'35" · 5'20" (média 2'44"/100); pausa de ~20–30" cumprida; FC até 169 na última |
 | 15 | 3×300 @ 8'27" (CSS+4") c/ 20" | 1.600 | ✅ 6 dez — 8'33" · 8'25" · 8'00" (média 2'46"/100); largada no alvo, sprint na última; pausas de 27" e 32" |
-| 16 | 2×400 @ 11'16" (CSS+4") c/ 30" | 1.500 | ✅ 13 dez — 11'09" · 11'00" (média 2'46"/100); 9" entre os dois, sem sprint final; piscina nova, aberta |
+| 16 | 2×400 @ 11'16" (CSS+4") c/ 30" | 1.500 | ✅ 13 dez — 11'09" · 11'00" (média 2'46"/100); 9" entre os dois, sem sprint final; pausa de 31"; piscina nova, aberta |
 | 17 | 1.000 contínuo @ 2'50", negative split 2'52" → 2'48" — checagem | 1.700 | prevista |
 | 18 | 5×200 @ 5'34" (CSS+2") c/ 15" | 1.700 | prevista |
 | 19 | 2×500 @ 14'10" (CSS+5") c/ 30" | 1.700 | prevista |
