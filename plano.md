@@ -34,7 +34,7 @@ Dois ciclos. O **ciclo 2 (sessões 13–20)** é o vigente; o ciclo 1 (06–12) 
 ### Sessão 15 — Repetições de 300 ✅ feita 6 dez (8'33" · 8'25" · 8'00" · pausas 27" e 32") · 1.600 m · ~52 min
 - **3×300 crawl @ 8'27" (CSS+4")** c/ 20" · 50 em 1'24,5"
 
-### Sessão 16 — Repetições de 400 · 1.500 m · ~50 min
+### Sessão 16 — Repetições de 400 ✅ feita 13 dez (11'09" · 11'00" · piscina nova, aberta) · 1.500 m · ~50 min
 - **2×400 crawl @ 11'16" (CSS+4")** c/ 30" · 50 em 1'24,5"
 - Parciais de 100 dentro de 4"; o 2º 400 não pode ser mais lento que o 1º — nem mais de 10" mais rápido (da 15: largada corrigida, sprint final ficou)
 
